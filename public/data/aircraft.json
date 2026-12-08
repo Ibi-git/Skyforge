@@ -1,0 +1,189 @@
+{
+  "_note": "Figures are approximate, tuned for believable handling rather than certified performance. Masses kg, lengths m, speeds kt, power W, thrust N. Body frame: x right, y up, z aft (nose = -z), origin at reference CG.",
+  "aircraft": [
+    {
+      "id": "c172", "name": "Cessna 172S Skyhawk", "role": "Single-engine piston trainer", "panel": "steam", "category": "piston",
+      "mass": { "empty": 770, "mtow": 1157, "fuelMax": 144, "ref": 1043, "I": [1285, 1825, 2667] },
+      "geo": { "S": 16.17, "b": 11.0, "c": 1.49, "wingY": 0.9, "eye": [-0.38, 0.55, -0.35] },
+      "cg": { "empty": 0.26, "fuel": 0.41, "ref": 0.28, "fwd": 0.19, "aft": 0.40 },
+      "stations": [
+        { "id": "front", "name": "Front seats", "max": 190, "arm": 0.22, "def": 160 },
+        { "id": "rear", "name": "Rear seats", "max": 190, "arm": 0.83, "def": 0 },
+        { "id": "bag", "name": "Baggage", "max": 54, "arm": 1.21, "def": 0 }
+      ],
+      "aero": {
+        "CL0": 0.31, "CLa": 5.14, "a0": 0.335, "M": 38, "CD0": 0.031, "e": 0.75,
+        "Cm0": 0.05, "Cma": -0.89, "Cmq": -12.4, "CmE": 0.58,
+        "CYb": -0.31, "CYp": -0.04, "CYr": 0.21, "CYR": -0.08,
+        "Clb": -0.089, "Clp": -0.47, "Clr": 0.096, "ClA": 0.062, "ClR": 0.0065,
+        "Cnb": 0.065, "Cnp": -0.03, "Cnr": -0.099, "CnA": -0.02, "CnR": 0.029, "CDgear": 0, "CDeng": 0.03
+      },
+      "flaps": { "deg": [0, 10, 20, 30], "dCL": [0, 0.20, 0.40, 0.55], "dCD": [0, 0.008, 0.022, 0.045], "dCm": [0, -0.01, -0.03, -0.05], "vfe": [999, 110, 85, 85], "rate": 4, "takeoff": 1, "landing": 3 },
+      "gear": { "retract": false, "time": 1, "vle": 999, "sd": 0.12, "pts": [
+        { "n": "nose", "pos": [0, -1.15, -1.35], "travel": 0.30, "share": 0.14, "steer": 10, "brake": false, "r": 0.2 },
+        { "n": "left", "pos": [-1.27, -1.15, 0.28], "travel": 0.36, "share": 0.43, "steer": 0, "brake": true, "r": 0.2 },
+        { "n": "right", "pos": [1.27, -1.15, 0.28], "travel": 0.36, "share": 0.43, "steer": 0, "brake": true, "r": 0.2 }
+      ] },
+      "hardpoints": [
+        { "pos": [0, -0.45, 3.7], "kind": "tail" }, { "pos": [-5.5, 0.9, 0.0], "kind": "wing" }, { "pos": [5.5, 0.9, 0.0], "kind": "wing" },
+        { "pos": [0, -0.75, -2.15], "kind": "prop" }, { "pos": [0, -0.7, 0.3], "kind": "belly" }
+      ],
+      "engines": [ { "type": "piston", "pos": [0, 0.15, -2.1], "power": 134200, "propEff": 0.70, "staticThrust": 1950, "idleRpm": 700, "maxRpm": 2700, "dir": 1, "discR": 0.9, "bsfc": 0.27, "tau": 0.35, "ss": 0.55, "idleFlow": 0.0015, "name": "Lycoming IO-360" } ],
+      "limits": { "vne": 163, "vno": 129, "gMax": 3.8, "gMin": -1.5, "hard": 3.0, "collapse": 5.0, "trimRange": 1 },
+      "ap": { "maxBank": 22, "rollRate": 9, "maxPitch": 14, "vsMax": 3.8, "athr": [0.05, 0.012], "climbThr": 1.0, "descThr": 0.0, "yawK": [0.0, 0.15] },
+      "model": {
+        "fuse": { "profile": [[-2.35, 0.0], [-2.2, 0.28], [-1.7, 0.50], [-0.9, 0.58], [0.4, 0.60], [1.6, 0.50], [2.8, 0.36], [4.1, 0.20], [4.55, 0.05]], "y": 0.12, "sy": 1.15 },
+        "wing": { "span": 11.0, "root": 1.65, "tip": 1.15, "sweep": 0, "dih": 1.5, "z": -0.1, "y": 0.80, "thick": 0.11, "strut": true },
+        "htail": { "span": 3.45, "root": 1.35, "tip": 0.85, "sweep": 8, "z": 3.75, "y": 0.22, "thick": 0.07 },
+        "vtail": { "h": 1.45, "root": 1.5, "tip": 0.85, "sweep": 30, "z": 3.45, "y": 0.32 },
+        "engines": [ { "kind": "prop", "x": 0, "y": 0.15, "z": -2.25, "r": 0.9, "blades": 2, "cowlR": 0.45, "cowlLen": 1.0 } ],
+        "cabin": { "z0": -1.0, "z1": 1.7, "y": 0.62 },
+        "colors": { "body": "#eef0f2", "accent": "#1c4e8f", "trim": "#c43a2f" },
+        "fixedGear": true
+      }
+    },
+    {
+      "id": "kingair", "name": "Beechcraft King Air 350", "role": "Twin turboprop", "panel": "glass", "category": "turboprop",
+      "mass": { "empty": 4100, "mtow": 6804, "fuelMax": 1600, "ref": 5900, "I": [26000, 34000, 50000] },
+      "geo": { "S": 28.8, "b": 17.65, "c": 1.76, "wingY": 0.5, "eye": [-0.4, 0.55, -4.7] },
+      "cg": { "empty": 0.24, "fuel": 0.30, "ref": 0.27, "fwd": 0.14, "aft": 0.36 },
+      "stations": [
+        { "id": "crew", "name": "Flight crew", "max": 200, "arm": -1.2, "def": 170 },
+        { "id": "cabin", "name": "Passengers (cabin)", "max": 900, "arm": 0.55, "def": 320 },
+        { "id": "bag", "name": "Baggage", "max": 250, "arm": 1.5, "def": 40 }
+      ],
+      "aero": {
+        "CL0": 0.26, "CLa": 5.0, "a0": 0.35, "M": 36, "CD0": 0.026, "e": 0.80,
+        "Cm0": 0.05, "Cma": -1.15, "Cmq": -16, "CmE": 0.85,
+        "CYb": -0.45, "CYp": 0, "CYr": 0.2, "CYR": -0.16,
+        "Clb": -0.10, "Clp": -0.5, "Clr": 0.10, "ClA": 0.04, "ClR": 0.012,
+        "Cnb": 0.11, "Cnp": -0.03, "Cnr": -0.14, "CnA": -0.01, "CnR": 0.085, "CDgear": 0.014, "CDeng": 0.025
+      },
+      "flaps": { "deg": [0, 17, 35], "dCL": [0, 0.40, 0.80], "dCD": [0, 0.025, 0.085], "dCm": [0, -0.03, -0.06], "vfe": [999, 200, 154], "rate": 3, "takeoff": 1, "landing": 2 },
+      "gear": { "retract": true, "time": 7, "vle": 184, "sd": 0.15, "pts": [
+        { "n": "nose", "pos": [0, -1.7, -4.4], "travel": 0.30, "share": 0.10, "steer": 45, "brake": false, "r": 0.28 },
+        { "n": "left", "pos": [-2.5, -1.7, 0.7], "travel": 0.32, "share": 0.45, "steer": 0, "brake": true, "r": 0.3 },
+        { "n": "right", "pos": [2.5, -1.7, 0.7], "travel": 0.32, "share": 0.45, "steer": 0, "brake": true, "r": 0.3 }
+      ] },
+      "hardpoints": [
+        { "pos": [0, -0.6, 7.3], "kind": "tail" }, { "pos": [-8.7, -0.2, 1.4], "kind": "wing" }, { "pos": [8.7, -0.2, 1.4], "kind": "wing" },
+        { "pos": [-2.6, -1.35, -2.9], "kind": "prop" }, { "pos": [2.6, -1.35, -2.9], "kind": "prop" }, { "pos": [0, -1.0, 0], "kind": "belly" }
+      ],
+      "engines": [
+        { "type": "turboprop", "pos": [-2.6, -0.1, -2.6], "power": 783000, "propEff": 0.85, "staticThrust": 12000, "idleFrac": 0.07, "tau": 2.5, "dir": 1, "discR": 1.35, "bsfc": 0.40, "ss": 0.5, "idleFlow": 0.035, "maxRpm": 1700, "reverse": true, "name": "PT6A-60A" },
+        { "type": "turboprop", "pos": [2.6, -0.1, -2.6], "power": 783000, "propEff": 0.85, "staticThrust": 12000, "idleFrac": 0.07, "tau": 2.5, "dir": 1, "discR": 1.35, "bsfc": 0.40, "ss": 0.5, "idleFlow": 0.035, "maxRpm": 1700, "reverse": true, "name": "PT6A-60A" }
+      ],
+      "yawDamper": true,
+      "limits": { "vne": 263, "vno": 200, "gMax": 3.2, "gMin": -1.2, "hard": 3.0, "collapse": 5.0, "trimRange": 1 },
+      "ap": { "maxBank": 25, "rollRate": 7, "maxPitch": 14, "vsMax": 12, "athr": [0.03, 0.007], "climbThr": 0.95, "descThr": 0.0, "yawK": [0.0, 0.5] },
+      "model": {
+        "fuse": { "profile": [[-6.4, 0.0], [-6.2, 0.3], [-5.3, 0.6], [-3.5, 0.72], [3.0, 0.74], [5.5, 0.55], [7.0, 0.33], [7.9, 0.1]], "y": 0.1, "sy": 1.05 },
+        "wing": { "span": 17.65, "root": 2.4, "tip": 1.15, "sweep": 2, "dih": 2, "z": 0.4, "y": -0.55, "thick": 0.17 },
+        "htail": { "span": 5.4, "root": 1.5, "tip": 0.8, "sweep": 25, "z": 7.0, "y": 2.35, "thick": 0.1 },
+        "vtail": { "h": 2.6, "root": 2.8, "tip": 1.3, "sweep": 38, "z": 6.3, "y": 0.4 },
+        "engines": [
+          { "kind": "turboprop", "x": -2.6, "y": -0.2, "z": -1.0, "r": 0.4, "len": 3.6, "propZ": -2.8, "propR": 1.35, "blades": 4 },
+          { "kind": "turboprop", "x": 2.6, "y": -0.2, "z": -1.0, "r": 0.4, "len": 3.6, "propZ": -2.8, "propR": 1.35, "blades": 4 }
+        ],
+        "cabin": { "z0": -4.8, "z1": 4.5, "y": 0.5, "windows": 9 },
+        "colors": { "body": "#f4f4f1", "accent": "#16365f", "trim": "#c8a24a" }
+      }
+    },
+    {
+      "id": "cj4", "name": "Cessna Citation CJ4", "role": "Light business jet", "panel": "glass", "category": "jet",
+      "mass": { "empty": 4660, "mtow": 7761, "fuelMax": 2640, "ref": 6600, "I": [22800, 45000, 62000] },
+      "geo": { "S": 31.8, "b": 15.5, "c": 2.1, "wingY": 0.0, "eye": [-0.4, 0.6, -6.2] },
+      "cg": { "empty": 0.28, "fuel": 0.33, "ref": 0.30, "fwd": 0.17, "aft": 0.40 },
+      "stations": [
+        { "id": "crew", "name": "Flight crew", "max": 200, "arm": -1.0, "def": 170 },
+        { "id": "cabin", "name": "Passengers (cabin)", "max": 700, "arm": 0.6, "def": 320 },
+        { "id": "bag", "name": "Baggage", "max": 330, "arm": 1.3, "def": 40 }
+      ],
+      "aero": {
+        "CL0": 0.24, "CLa": 4.9, "a0": 0.35, "M": 36, "CD0": 0.022, "e": 0.78,
+        "Cm0": 0.06, "Cma": -1.2, "Cmq": -17, "CmE": 0.9,
+        "CYb": -0.5, "CYp": 0, "CYr": 0.2, "CYR": -0.15,
+        "Clb": -0.10, "Clp": -0.45, "Clr": 0.10, "ClA": 0.045, "ClR": 0.01,
+        "Cnb": 0.12, "Cnp": -0.03, "Cnr": -0.14, "CnA": -0.012, "CnR": 0.07, "CDgear": 0.014, "CDeng": 0.012, "CDsb": 0.04, "CLsb": -0.15
+      },
+      "flaps": { "deg": [0, 15, 35], "dCL": [0, 0.45, 0.95], "dCD": [0, 0.025, 0.08], "dCm": [0, -0.04, -0.09], "vfe": [999, 200, 175], "rate": 3, "takeoff": 1, "landing": 2 },
+      "gear": { "retract": true, "time": 6, "vle": 200, "sd": 0.14, "pts": [
+        { "n": "nose", "pos": [0, -1.5, -6.0], "travel": 0.28, "share": 0.10, "steer": 60, "brake": false, "r": 0.25 },
+        { "n": "left", "pos": [-1.35, -1.5, 0.65], "travel": 0.30, "share": 0.45, "steer": 0, "brake": true, "r": 0.28 },
+        { "n": "right", "pos": [1.35, -1.5, 0.65], "travel": 0.30, "share": 0.45, "steer": 0, "brake": true, "r": 0.28 }
+      ] },
+      "hardpoints": [
+        { "pos": [0, -0.3, 7.6], "kind": "tail" }, { "pos": [-7.7, -0.45, 1.2], "kind": "wing" }, { "pos": [7.7, -0.45, 1.2], "kind": "wing" },
+        { "pos": [0, -0.9, 0.3], "kind": "belly" }
+      ],
+      "engines": [
+        { "type": "jet", "pos": [-1.15, 0.55, 4.6], "T0": 16000, "idleN": 0.23, "tauUp": 3.0, "tauDown": 2.2, "tsfc": 1.25e-5, "idleFlow": 0.035, "reverse": true, "name": "FJ44-4A" },
+        { "type": "jet", "pos": [1.15, 0.55, 4.6], "T0": 16000, "idleN": 0.23, "tauUp": 3.0, "tauDown": 2.2, "tsfc": 1.25e-5, "idleFlow": 0.035, "reverse": true, "name": "FJ44-4A" }
+      ],
+      "yawDamper": true,
+      "limits": { "vne": 305, "vno": 260, "gMax": 3.2, "gMin": -1.2, "hard": 3.0, "collapse": 5.0, "trimRange": 1 },
+      "ap": { "maxBank": 27, "rollRate": 7, "maxPitch": 14, "vsMax": 15, "athr": [0.03, 0.006], "climbThr": 0.95, "descThr": 0.0, "yawK": [0.0, 0.5] },
+      "model": {
+        "fuse": { "profile": [[-8.0, 0.0], [-7.7, 0.3], [-6.5, 0.62], [-4.5, 0.78], [3.0, 0.8], [6.0, 0.55], [8.2, 0.22], [8.9, 0.08]], "y": 0.1, "sy": 1.04 },
+        "wing": { "span": 15.5, "root": 2.6, "tip": 1.25, "sweep": 12, "dih": 2, "z": 0.9, "y": -0.45, "thick": 0.15 },
+        "htail": { "span": 5.2, "root": 1.9, "tip": 1.0, "sweep": 28, "z": 8.1, "y": 2.35, "thick": 0.09 },
+        "vtail": { "h": 2.5, "root": 3.0, "tip": 1.4, "sweep": 38, "z": 7.4, "y": 0.45 },
+        "engines": [
+          { "kind": "fan", "x": -1.15, "y": 0.55, "z": 4.6, "r": 0.42, "len": 2.2 },
+          { "kind": "fan", "x": 1.15, "y": 0.55, "z": 4.6, "r": 0.42, "len": 2.2 }
+        ],
+        "cabin": { "z0": -6.4, "z1": 4.6, "y": 0.5, "windows": 6 },
+        "colors": { "body": "#f2f3f5", "accent": "#7a1f2b", "trim": "#2b2b30" }
+      }
+    },
+    {
+      "id": "b738", "name": "Boeing 737-800", "role": "Narrow-body airliner", "panel": "glass", "category": "jet",
+      "mass": { "empty": 41400, "mtow": 79000, "fuelMax": 16700, "ref": 65000, "I": [1900000, 2600000, 4000000] },
+      "geo": { "S": 124.6, "b": 35.8, "c": 3.96, "wingY": -0.5, "eye": [-0.6, 1.9, -16.4] },
+      "cg": { "empty": 0.22, "fuel": 0.30, "ref": 0.26, "fwd": 0.10, "aft": 0.32 },
+      "stations": [
+        { "id": "crew", "name": "Flight deck", "max": 300, "arm": -2.5, "def": 250 },
+        { "id": "paxf", "name": "Passengers (forward)", "max": 7500, "arm": -0.8, "def": 6500 },
+        { "id": "paxa", "name": "Passengers (aft)", "max": 7500, "arm": 0.9, "def": 6500 },
+        { "id": "cgof", "name": "Cargo (forward hold)", "max": 4500, "arm": -0.6, "def": 1500 },
+        { "id": "cgoa", "name": "Cargo (aft hold)", "max": 5500, "arm": 0.8, "def": 1500 }
+      ],
+      "aero": {
+        "CL0": 0.28, "CLa": 5.3, "a0": 0.35, "M": 36, "CD0": 0.021, "e": 0.80,
+        "Cm0": 0.07, "Cma": -1.3, "Cmq": -24, "CmE": 1.0,
+        "CYb": -0.7, "CYp": 0, "CYr": 0.3, "CYR": -0.2,
+        "Clb": -0.12, "Clp": -0.5, "Clr": 0.15, "ClA": 0.035, "ClR": 0.01,
+        "Cnb": 0.14, "Cnp": -0.03, "Cnr": -0.18, "CnA": -0.008, "CnR": 0.09, "CDgear": 0.013, "CDeng": 0.01, "CDsb": 0.035, "CLsb": -0.2
+      },
+      "flaps": { "deg": [0, 1, 2, 5, 10, 15, 25, 30, 40], "dCL": [0, 0.12, 0.22, 0.40, 0.55, 0.70, 0.95, 1.1, 1.25], "dCD": [0, 0.002, 0.004, 0.008, 0.015, 0.025, 0.05, 0.075, 0.105], "dCm": [0, -0.01, -0.015, -0.03, -0.05, -0.06, -0.08, -0.10, -0.12], "vfe": [999, 250, 250, 250, 210, 200, 190, 175, 162], "rate": 2.5, "takeoff": 3, "landing": 8 },
+      "gear": { "retract": true, "time": 10, "vle": 270, "sd": 0.2, "pts": [
+        { "n": "nose", "pos": [0, -3.3, -14.4], "travel": 0.40, "share": 0.077, "steer": 70, "brake": false, "r": 0.5 },
+        { "n": "left", "pos": [-2.85, -3.3, 1.2], "travel": 0.45, "share": 0.46, "steer": 0, "brake": true, "r": 0.5 },
+        { "n": "right", "pos": [2.85, -3.3, 1.2], "travel": 0.45, "share": 0.46, "steer": 0, "brake": true, "r": 0.5 }
+      ] },
+      "hardpoints": [
+        { "pos": [0, 0.2, 20.6], "kind": "tail" }, { "pos": [-17.9, 0.5, 5.0], "kind": "wing" }, { "pos": [17.9, 0.5, 5.0], "kind": "wing" },
+        { "pos": [-5.7, -2.5, -3.0], "kind": "engine" }, { "pos": [5.7, -2.5, -3.0], "kind": "engine" }, { "pos": [0, -1.75, 0], "kind": "belly" }
+      ],
+      "engines": [
+        { "type": "jet", "pos": [-5.7, -1.55, -3.2], "T0": 117000, "idleN": 0.25, "tauUp": 4.5, "tauDown": 3.0, "tsfc": 1.05e-5, "idleFlow": 0.12, "reverse": true, "name": "CFM56-7B26" },
+        { "type": "jet", "pos": [5.7, -1.55, -3.2], "T0": 117000, "idleN": 0.25, "tauUp": 4.5, "tauDown": 3.0, "tsfc": 1.05e-5, "idleFlow": 0.12, "reverse": true, "name": "CFM56-7B26" }
+      ],
+      "yawDamper": true,
+      "limits": { "vne": 340, "vno": 340, "gMax": 2.5, "gMin": -1.0, "hard": 2.6, "collapse": 4.5, "trimRange": 1 },
+      "ap": { "maxBank": 25, "rollRate": 5, "maxPitch": 12, "vsMax": 15, "athr": [0.025, 0.005], "climbThr": 0.9, "descThr": 0.0, "yawK": [0.0, 0.6] },
+      "model": {
+        "fuse": { "profile": [[-18.5, 0.0], [-18.2, 0.5], [-17.0, 1.2], [-15.0, 1.72], [-11.0, 1.88], [14.0, 1.88], [17.5, 1.35], [20.0, 0.55], [21.0, 0.12]], "y": 0.1, "sy": 1.0 },
+        "wing": { "span": 35.8, "root": 6.4, "tip": 1.7, "sweep": 25, "dih": 6, "z": 0.9, "y": -1.15, "thick": 0.38, "winglet": true },
+        "htail": { "span": 14.3, "root": 4.9, "tip": 1.5, "sweep": 32, "z": 18.3, "y": 1.2, "thick": 0.2 },
+        "vtail": { "h": 6.3, "root": 6.2, "tip": 2.6, "sweep": 36, "z": 15.9, "y": 1.2 },
+        "engines": [
+          { "kind": "fan", "x": -5.7, "y": -1.55, "z": -3.4, "r": 1.1, "len": 4.4 },
+          { "kind": "fan", "x": 5.7, "y": -1.55, "z": -3.4, "r": 1.1, "len": 4.4 }
+        ],
+        "cabin": { "z0": -16.0, "z1": 17.0, "y": 0.45, "windows": 34 },
+        "colors": { "body": "#f6f6f4", "accent": "#1b4d9b", "trim": "#e7a321" }
+      }
+    }
+  ]
+}

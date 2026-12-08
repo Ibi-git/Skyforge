@@ -1,0 +1,14 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm install
+      - name: Syntax check all modules
+        run: for f in $(find public/js server.js tools -name '*.js' -o -name '*.mjs'); do node --check $f || exit 1; done
+      - name: Flight model tests
+        run: npm test

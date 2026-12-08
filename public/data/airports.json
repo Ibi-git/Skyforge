@@ -1,0 +1,103 @@
+{
+  "_note": "Codes, elevations, runway numbers/lengths are real (approximate). Runway positions/layouts are SIMPLIFIED. ILS frequencies are PLACEHOLDERS in the valid 108.10-111.95 MHz band - replace with AIP/OurAirports data in a later stage. Headings are magnetic; the world grid is aligned to magnetic north. Fuel prices/currency are game values.",
+  "airports": [
+    {
+      "icao": "EGLL", "iata": "LHR", "name": "London Heathrow", "city": "London", "country": "United Kingdom", "tier": "International hub",
+      "lat": 51.4775, "lon": -0.4614, "elev": 25, "currency": "GBP", "fuel": { "jet": 0.85, "avgas": 2.10 },
+      "runways": [
+        { "a": "09L", "b": "27R", "hdg": 90, "len": 3902, "wid": 50, "cx": 150, "cz": -700, "surf": "asphalt", "taxi": 1, "ils": { "a": { "freq": 110.10 }, "b": { "freq": 110.30 } } },
+        { "a": "09R", "b": "27L", "hdg": 90, "len": 3660, "wid": 50, "cx": -150, "cz": 700, "surf": "asphalt", "taxi": -1, "ils": { "a": { "freq": 109.50 }, "b": { "freq": 109.90 } } }
+      ],
+      "aprons": [ { "x": -1000, "z": 0, "w": 1100, "d": 260 }, { "x": -2700, "z": -120, "w": 700, "d": 220 } ],
+      "buildings": [
+        { "type": "terminal", "x": -1000, "z": -20, "w": 900, "d": 70, "h": 24, "rot": 0 },
+        { "type": "terminal", "x": -2700, "z": -130, "w": 520, "d": 80, "h": 30, "rot": 0 },
+        { "type": "tower", "x": -650, "z": -190, "h": 85 }
+      ],
+      "terrain": { "amp": 14, "scale": 6000, "ground": "grass", "colors": { "grass": [0.26, 0.38, 0.17], "rock": [0.42, 0.40, 0.36] }, "snowLine": 99999 },
+      "cities": [ { "x": -16000, "z": 4000, "r": 6000, "hMin": 8, "hMax": 60, "n": 1400 }, { "x": 7000, "z": 1500, "r": 3000, "hMin": 6, "hMax": 22, "n": 500 } ],
+      "trees": { "kind": "deciduous", "density": 0.55, "radius": 14000 }
+    },
+    {
+      "icao": "KJFK", "iata": "JFK", "name": "John F. Kennedy Intl", "city": "New York", "country": "United States", "tier": "International hub",
+      "lat": 40.6413, "lon": -73.7781, "elev": 4, "currency": "USD", "fuel": { "jet": 0.80, "avgas": 2.30 },
+      "runways": [
+        { "a": "13R", "b": "31L", "hdg": 134, "len": 4423, "wid": 61, "cx": 400, "cz": 650, "surf": "asphalt", "taxi": -1, "ils": { "a": { "freq": 110.90 }, "b": { "freq": 111.50 } } },
+        { "a": "13L", "b": "31R", "hdg": 134, "len": 3048, "wid": 61, "cx": -500, "cz": -650, "surf": "asphalt", "taxi": 1, "ils": { "a": { "freq": 110.70 }, "b": { "freq": 111.10 } } },
+        { "a": "04L", "b": "22R", "hdg": 44, "len": 3460, "wid": 61, "cx": -2200, "cz": 400, "surf": "asphalt", "taxi": 0, "ils": { "a": { "freq": 111.70 }, "b": { "freq": 110.50 } } }
+      ],
+      "aprons": [ { "x": 300, "z": -250, "w": 1200, "d": 300, "rot": 40 } ],
+      "buildings": [
+        { "type": "terminal", "x": 300, "z": -330, "w": 800, "d": 70, "h": 26, "rot": 40 },
+        { "type": "tower", "x": 120, "z": -40, "h": 90 }
+      ],
+      "terrain": { "amp": 5, "scale": 4000, "ground": "grass", "colors": { "grass": [0.30, 0.40, 0.22], "rock": [0.45, 0.43, 0.40] }, "snowLine": 99999,
+        "sea": [ { "nx": 0.5, "nz": 0.85, "d": 5200 } ] },
+      "cities": [ { "x": -17000, "z": -15000, "r": 2600, "hMin": 40, "hMax": 330, "n": 700 }, { "x": -5000, "z": 3000, "r": 6000, "hMin": 6, "hMax": 18, "n": 1500 } ],
+      "trees": { "kind": "deciduous", "density": 0.4, "radius": 12000 }
+    },
+    {
+      "icao": "YSSY", "iata": "SYD", "name": "Sydney Kingsford Smith", "city": "Sydney", "country": "Australia", "tier": "International hub (coastal)",
+      "lat": -33.9461, "lon": 151.1772, "elev": 6, "currency": "AUD", "fuel": { "jet": 0.95, "avgas": 2.40 },
+      "runways": [
+        { "a": "16R", "b": "34L", "hdg": 160, "len": 3962, "wid": 45, "cx": -450, "cz": 0, "surf": "asphalt", "taxi": 1, "ils": { "a": { "freq": 109.90 }, "b": { "freq": 111.10 } } },
+        { "a": "16L", "b": "34R", "hdg": 160, "len": 2438, "wid": 45, "cx": 500, "cz": -250, "surf": "asphalt", "taxi": -1, "ils": { "a": { "freq": 110.30 }, "b": { "freq": 108.90 } } },
+        { "a": "07", "b": "25", "hdg": 70, "len": 2530, "wid": 45, "cx": -100, "cz": 1450, "surf": "asphalt", "taxi": 0, "ils": {} }
+      ],
+      "aprons": [ { "x": -1500, "z": -700, "w": 900, "d": 260, "rot": 20 } ],
+      "buildings": [
+        { "type": "terminal", "x": -1500, "z": -780, "w": 700, "d": 70, "h": 22, "rot": 20 },
+        { "type": "tower", "x": -1200, "z": -300, "h": 80 }
+      ],
+      "terrain": { "amp": 22, "scale": 3500, "ground": "grass", "colors": { "grass": [0.36, 0.40, 0.20], "rock": [0.55, 0.45, 0.32] }, "snowLine": 99999,
+        "sea": [ { "nx": 0.34, "nz": 0.94, "d": 3050 }, { "nx": 0.95, "nz": -0.2, "d": 2300 } ] },
+      "cities": [ { "x": -9000, "z": -9000, "r": 4000, "hMin": 8, "hMax": 120, "n": 1200 } ],
+      "trees": { "kind": "eucalyptus", "density": 0.5, "radius": 10000 }
+    },
+    {
+      "icao": "LOWI", "iata": "INN", "name": "Innsbruck Kranebitten", "city": "Innsbruck", "country": "Austria", "tier": "Alpine valley airport",
+      "lat": 47.2602, "lon": 11.3440, "elev": 581, "currency": "EUR", "fuel": { "jet": 1.10, "avgas": 2.60 },
+      "runways": [ { "a": "08", "b": "26", "hdg": 80, "len": 2000, "wid": 45, "cx": 0, "cz": 0, "surf": "asphalt", "taxi": 1, "ils": {} } ],
+      "aprons": [ { "x": -300, "z": 200, "w": 400, "d": 120, "rot": 80 } ],
+      "buildings": [
+        { "type": "terminal", "x": -300, "z": 140, "w": 160, "d": 40, "h": 14, "rot": 80 },
+        { "type": "tower", "x": -150, "z": 120, "h": 28 },
+        { "type": "hangar", "x": -520, "z": 190, "w": 70, "d": 45, "h": 12, "rot": 80 }
+      ],
+      "terrain": { "amp": 260, "scale": 2600, "ridge": 0.35, "ground": "grass", "colors": { "grass": [0.22, 0.34, 0.15], "rock": [0.5, 0.48, 0.45] }, "snowLine": 2250,
+        "valley": { "angle": 80, "half": 700, "rise": 1900, "width": 2800 } },
+      "cities": [ { "x": 4500, "z": 400, "r": 1600, "hMin": 8, "hMax": 30, "n": 500 } ],
+      "trees": { "kind": "pine", "density": 0.7, "radius": 9000 }
+    },
+    {
+      "icao": "VNLK", "iata": "LUA", "name": "Tenzing-Hillary (Lukla)", "city": "Lukla", "country": "Nepal", "tier": "Extreme STOL airstrip",
+      "lat": 27.6869, "lon": 86.7314, "elev": 2832, "currency": "NPR", "fuel": { "jet": 1.60, "avgas": 3.40 },
+      "runways": [ { "a": "06", "b": "24", "hdg": 60, "len": 527, "wid": 20, "cx": 0, "cz": 0, "surf": "asphalt", "slope": 0.112, "taxi": 0, "ils": {} } ],
+      "aprons": [ { "x": -40, "z": 40, "w": 90, "d": 60, "rot": 60, "elev": 2832 } ],
+      "buildings": [ { "type": "terminal", "x": -40, "z": 70, "w": 50, "d": 18, "h": 8, "rot": 60 }, { "type": "tower", "x": -70, "z": 60, "h": 14 } ],
+      "flatMargin": 25, "blend": 120,
+      "terrain": { "amp": 1400, "scale": 4200, "ridge": 0.7, "ground": "grass", "oct": 6, "colors": { "grass": [0.28, 0.33, 0.18], "rock": [0.45, 0.42, 0.40] }, "snowLine": 4500,
+        "gauss": [ { "x": 560, "z": -330, "r": 330, "h": 620 }, { "x": -520, "z": 300, "r": 380, "h": -520 } ] },
+      "cities": [ { "x": 400, "z": 400, "r": 250, "hMin": 4, "hMax": 9, "n": 60 } ],
+      "trees": { "kind": "pine", "density": 0.45, "radius": 4000 }
+    },
+    {
+      "icao": "KDEN", "iata": "DEN", "name": "Denver Intl", "city": "Denver", "country": "United States", "tier": "High-altitude hub",
+      "lat": 39.8561, "lon": -104.6737, "elev": 1656, "currency": "USD", "fuel": { "jet": 0.78, "avgas": 2.20 },
+      "runways": [
+        { "a": "16R", "b": "34L", "hdg": 160, "len": 4877, "wid": 61, "cx": 300, "cz": 0, "surf": "concrete", "taxi": -1, "ils": { "a": { "freq": 111.30 }, "b": { "freq": 109.30 } } },
+        { "a": "16L", "b": "34R", "hdg": 160, "len": 3658, "wid": 46, "cx": -1200, "cz": 0, "surf": "concrete", "taxi": 1, "ils": { "a": { "freq": 110.90 }, "b": { "freq": 111.90 } } },
+        { "a": "07", "b": "25", "hdg": 70, "len": 3658, "wid": 46, "cx": -2600, "cz": 3200, "surf": "concrete", "taxi": 0, "ils": { "a": { "freq": 108.70 } } }
+      ],
+      "aprons": [ { "x": -450, "z": 0, "w": 400, "d": 1400, "rot": 90 } ],
+      "buildings": [
+        { "type": "terminal", "x": -450, "z": 0, "w": 1200, "d": 70, "h": 24, "rot": 90 },
+        { "type": "tower", "x": -520, "z": -300, "h": 100 }
+      ],
+      "terrain": { "amp": 28, "scale": 9000, "ground": "grass", "colors": { "grass": [0.52, 0.47, 0.28], "rock": [0.5, 0.45, 0.4] }, "snowLine": 3600,
+        "gauss": [ { "x": -85000, "z": -5000, "r": 38000, "h": 2600 }, { "x": -70000, "z": 40000, "r": 25000, "h": 1800 } ] },
+      "cities": [ { "x": -32000, "z": -2000, "r": 6000, "hMin": 8, "hMax": 140, "n": 1100 } ],
+      "trees": { "kind": "deciduous", "density": 0.08, "radius": 9000 }
+    }
+  ]
+}

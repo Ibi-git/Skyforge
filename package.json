@@ -1,0 +1,10 @@
+{
+  "name": "skyforge",
+  "version": "0.2.0",
+  "description": "SkyForge - a browser-based 3D flight simulator (Stage 1 & 2)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js", "test": "node tools/run-tests.mjs" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "three": "0.160.0" }
+}

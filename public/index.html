@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkyForge — Flight Simulator</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="importmap">
+    { "imports": { "three": "/vendor/three/build/three.module.js", "three/addons/": "/vendor/three/examples/jsm/" } }
+  </script>
+</head>
+<body>
+  <canvas id="view"></canvas>
+
+  <div id="hud" class="hidden">
+    <div id="alerts"></div>
+    <div id="info" class="card"></div>
+    <div id="apPanel" class="card"></div>
+    <div id="sysPanel" class="card hidden"></div>
+    <div id="help" class="card hidden"></div>
+    <div id="toast"></div>
+  </div>
+  <div id="panelWrap" class="hidden"><canvas id="panel"></canvas></div>
+
+  <!-- flight planner / start screen -->
+  <div id="planner" class="screen">
+    <div class="sheet">
+      <header>
+        <div class="logo">SkyForge</div>
+        <div class="sub">Flight planner &mdash; choose your aircraft, airport and conditions</div>
+      </header>
+      <div id="loading" class="loading">Loading data&hellip;</div>
+      <div class="cols" id="plannerCols"></div>
+    </div>
+  </div>
+
+  <div id="pauseMenu" class="screen hidden"></div>
+  <div id="crashScreen" class="screen hidden"></div>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
